@@ -36,7 +36,7 @@ Author XML and CSS under `content/csgo_addons/<addon>/panorama/{layout,styles}/c
 .sample-menu.shown { visibility: visible; }
 ```
 
-The anonymous outer panel accommodates the loader's root identity. Put updateable IDs inside it. Author the menu hidden because spawning one layout entity makes its authored appearance available to all players; reveal it with a per-player class.
+The anonymous outer panel accommodates the loader's root identity. Put updateable IDs inside it. Author the menu hidden, because a layout shows its authored appearance as soon as its entity spawns. Reveal it with a class on that player's own layout, as described in [one layout per player](per-player-layouts.md).
 
 ## Validator subset
 
@@ -52,7 +52,7 @@ The custom HUD validator accepts these elements and attributes:
 
 Put text in a Label's `text` attribute. Keep visual state in authored classes and `{s:name}` dialog variables. Plugin code receives clicks by Button ID. JavaScript sections, snippets, inline styles, `onactivate`, `TextEntry`, and typical web attributes fall outside this validator subset. Chat is the available text-input route. Image `src` is static; class-controlled `background-image` supports authored alternatives.
 
-Check the client console when loading fails. `Failed to load layout` points to the resource path or client assets. `did not pass CustomHud validation` with a disallowed attribute points to markup. Fix the reported violation and load again; the validator can report one violation per attempt.
+Check the client console when loading fails. `Failed to load layout` points to the resource path or client assets. An empty layout with repeated `Unable to find panel` errors can mean that the plugin used the source `.xml` path instead of `.vxml_c`. `did not pass CustomHud validation` with a disallowed attribute points to markup. Fix the reported violation and load again; the validator can report one violation per attempt.
 
 ## Styling decisions
 

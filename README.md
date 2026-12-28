@@ -35,7 +35,7 @@ Plugin installs include the MCP configuration. Start a new session after install
 | [sws2-thread-management](skills/sws2-thread-management/SKILL.md) | Game-thread work and async handoffs |
 | [sws2-performance-profiler](skills/sws2-performance-profiler/SKILL.md) | Capture and diagnose performance |
 | [sws2-menus](skills/sws2-menus/SKILL.md) | Player menus (`Core.Menu`), renderers and the deprecated `Core.MenusAPI` |
-| [sws2-panorama-authoring](skills/sws2-panorama-authoring/SKILL.md) | Custom HUD layouts and clicks |
+| [sws2-panorama-authoring](skills/sws2-panorama-authoring/SKILL.md) | Custom HUD layouts, one entity per player, and clicks |
 | [sws2-native-and-memory](skills/sws2-native-and-memory/SKILL.md) | Native calls, hooks and gamedata |
 | [sws2-traceray](skills/sws2-traceray/SKILL.md) | Aim queries and collision traces |
 
